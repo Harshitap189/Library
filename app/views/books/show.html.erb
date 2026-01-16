@@ -1,0 +1,19 @@
+<div class="col-lg-8 mx-auto mb-5 shadow p-3 mt-5 ">
+    <div class="card  border-0">
+        <div class=' card-title row bg-success  text-white p-3 '>
+            <h1 class='lead col'><strong> Title:-</strong> <%= @book.title %></h1>
+            <h1 class='lead  col'><strong> Author:-</strong> <%= @book.author%></h1>
+        </div>                   
+       <div class="card-body">
+            <div class='  '>
+                <h6 class='lead text-dark '><%= @book.content%></h6>
+            </div>
+            <div class="row mt-3">
+               <%= link_to "Books List",books_path, class:"text-success col-2"%>
+
+              <%= link_to "Back To Home",root_path, class:"text-dark col-2 "%>
+            </div>
+        </div>
+    </div>
+
+</div>

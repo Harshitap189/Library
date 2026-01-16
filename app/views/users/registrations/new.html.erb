@@ -1,0 +1,43 @@
+<div class="row border border-light col-lg-6 mx-auto bg-white mb-3">
+  <div class="col-lg-6 mx-auto col">
+    <div class="card border border-white">
+      <h2 class="text-center text-success">Sign up</h2>
+      <div class="card-body">
+
+        <%= form_for(resource, as: resource_name, url: registration_path(resource_name)) do |f| %>
+          <%= render "devise/shared/error_messages", resource: resource %>
+
+          <div class="form-group">
+            <% f.label :email,class:"form-label mb-2" %>
+            <%= f.email_field :email, autofocus: true, autocomplete: "email",class:"form-control form-control-lg",placeholder:"email" %>
+          </div>
+
+          <div class="form-group">
+            <% f.label :password ,class:"form-label mb-2"%>
+            <% if @minimum_password_length %>
+            <em>(<%= @minimum_password_length %> characters minimum)</em>
+            <% end %><br />
+            <%= f.password_field :password, autocomplete: "new-password",class:"form-control form-control-lg mb-2",placeholder:"new password" %>
+          </div>
+
+          <div class="form-group">
+            <% f.label :password_confirmation,class:"form-label mb-2" %>
+            <%= f.password_field :password_confirmation, autocomplete: "new-password",class:"form-control form-control-lg",placeholder:"password confirmation" %>
+          </div>
+
+          <div class="form-group">
+            <%= f.submit "Sign up",class:"btn btn-success mt-3 form-control" %>
+          </div>
+        <% end %>
+
+        <%= render "devise/shared/links" %>
+      </div>
+    </div>
+  </div>
+  <div class="col ">
+    <%= image_tag "https://thumbs.dreamstime.com/b/tree-knowledge-logo-open-book-growing-education-growth-creative-featuring-symbolizing-375960255.jpg",width:"250px",height:"320px"%>
+  </div>
+
+  
+</div>
+
